@@ -1,0 +1,59 @@
+body {
+            background-color: #f0f2f5; 
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            font-family: 'Montserrat', sans-serif;
+        }
+        .invitation-card {
+            background-color: #fffdfc; 
+            width: 100%;
+            max-width: 450px; 
+            padding: 80px 40px;
+            text-align: center;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.05); 
+            position: relative;
+        }
+        .script-header {
+            font-family: 'Pinyon Script', cursive;
+            font-size: 60px;
+            color: #2c2c2c;
+            line-height: 1.2;
+            margin-bottom: 50px;
+            font-weight: 400;
+        }
+        .script-header span {
+            display: block;
+        }
+        .script-header .word-wedding {
+            font-size: 85px; 
+            margin: -15px 0; 
+        }
+        .couple-names {
+            font-size: 14px;
+            color: #1a1a1a;
+            text-transform: uppercase; 
+            letter-spacing: 3px; 
+            margin-bottom: 40px;
+            font-weight: 400;
+        }
+        .details {
+            font-size: 11px;
+            color: #4a4a4a;
+            text-transform: uppercase;
+            letter-spacing: 2.5px;
+            line-height: 2.2;
+            margin-bottom: 50px;
+        }
+        .details p {
+            margin: 5px 0;
+        }
+        .footer-note {
+            font-family: 'Playfair Display', serif; 
+            font-style: italic;
+            font-size: 14px;
+            color: #666;
+            letter-spacing: 1px;
+        }

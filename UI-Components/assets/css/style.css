@@ -1,0 +1,48 @@
+body {
+            margin: 0;
+            padding: 0;
+            background-color: #dbb376; 
+            font-family: "Times New Roman", Times, serif; 
+        }
+        .banner {
+            background-color: #8b4513; 
+            padding: 60px 20px;
+            text-align: center;
+        }
+        .banner h1 {
+            margin: 0;
+            color: #000;
+            font-size: 48px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-weight: bold;
+        }
+        .navbar {
+            text-align: center;
+            padding: 20px 0;
+        }
+        .navbar a {
+            text-decoration: none; 
+            color: #1a6b1a; 
+            font-size: 20px;
+            margin: 0 15px; 
+            text-transform: uppercase;
+            font-weight: bold;
+        }
+        .navbar a:hover {
+            text-decoration: underline; 
+        }
+        .content {
+            padding: 20px 40px;
+            color: #222;
+        }
+        .content h2 {
+            font-size: 32px;
+            color: #000;
+            margin-bottom: 20px;
+        }
+        .content p {
+            font-size: 20px;
+            margin-bottom: 15px;
+            color: #3b2611; 
+        }
